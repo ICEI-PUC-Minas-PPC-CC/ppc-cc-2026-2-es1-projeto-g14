@@ -28,6 +28,15 @@ Foco na fase de Descoberta (Discovery) para a elaboração da versão inicial do
 - [`/docs/01_descoberta/03_product_backlog.md`](./docs/01_descoberta/03_product_backlog.md)
 - [`/docs/01_descoberta/99_video_etapa_1.md`](./docs/01_descoberta/99_video_etapa_1.md)
 
+### 2. Etapa 2: Refinamento do Backlog
+
+Desdobramento das funcionalidades do MVP em histórias de usuário no formato Connextra, critérios de aceitação em BDD (Gherkin), estimativas e wireframes de baixa fidelidade.
+
+#### Artefatos:
+
+- [`/docs/02_refinamento/01_product_backlog_refinado.md`](./docs/02_refinamento/01_product_backlog_refinado.md)
+- [`/docs/02_refinamento/img/`](./docs/02_refinamento/img/)
+
 ## Licença
 
 Este projeto está licenciado sob a **MIT License**. Consulte o arquivo [`LICENSE`](LICENSE.md) para mais detalhes.
